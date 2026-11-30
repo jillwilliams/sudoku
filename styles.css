@@ -11,6 +11,7 @@ hr {
 /* text: errors number */
 #errors {
     font-size: 35px;
+    color: red;
 }
 
 /* text: errors */
