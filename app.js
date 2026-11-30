@@ -1,4 +1,4 @@
-// const endGameMessage = document.getElementById("errors");
+
 var numSelected = null;
 var tileSelected = null;
 var errors = 0;
@@ -19,7 +19,6 @@ window.onload = function() {
         });
     }
 
-    // Optional: Hook up a "New Game" button if you add <button id="new-game-btn">New Game</button> to your HTML
     const newGameBtn = document.getElementById("new-game-btn");
     if (newGameBtn) {
         newGameBtn.addEventListener("click", function() {
@@ -233,13 +232,50 @@ function selectTile() {
     }
 
     this.classList.remove("tile-guess");
+
     if (solution[r][c] == numSelected.id) {
         this.innerText = numSelected.id;
         this.classList.remove("tile-wrong");
+        
+        // Check if the player won after placing a valid number
+        if (checkWin()) {
+            winGame();
+        }
     } else {
         this.innerText = numSelected.id;
         this.classList.add("tile-wrong");
         errors += 1;
         document.getElementById("errors").innerText = errors;
+    }
+}
+
+
+function checkWin() {
+    for (let r = 0; r < 9; r++) {
+        for (let c = 0; c < 9; c++) {
+            let tile = document.getElementById(r.toString() + "-" + c.toString());
+            
+            // If the tile doesn't match the solution OR is still marked as a guess, they haven't won yet
+            if (tile.innerText != solution[r][c] || tile.classList.contains("tile-guess")) {
+                return false;
+            }
+        }
+    }
+    return true;
+}
+
+
+function winGame() {
+    const endGameMessage = document.getElementById("win");
+    endGameMessage.innerText = "Congratulations! You Win!";
+    
+    // Optional: Deselect any active numbers/tiles so the board looks clean
+    if (numSelected) {
+        numSelected.classList.remove("number-selected");
+        numSelected = null;
+    }
+    if (tileSelected) {
+        tileSelected.classList.remove("tile-selected");
+        tileSelected = null;
     }
 }
