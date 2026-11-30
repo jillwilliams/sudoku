@@ -96,3 +96,19 @@ hr {
     color: #00008b;            
 }
 
+.tile-selected {
+    outline: 2px solid #007bff;
+    outline-offset: -2px;
+}
+
+#new-game-btn {
+    width: 150px;
+    height: 50px;
+    border-radius: 15px;
+    background-color: #3b82f6;
+    color: white;
+    border: 2px solid black;
+    font-family: inherit;
+    font-size: 25px;
+    margin-top: 10px;
+}
