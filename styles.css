@@ -118,3 +118,909 @@ hr {
     font-size: 25px;
     margin-top: 10px;
 }
+
+/* ======================================= */
+/* ipad pro 13 */
+@media screen and (max-width: 1032px) {
+    /* grey bar under title */
+    hr {
+        width: 500px;
+    }
+
+    /* text: errors number */
+    #errors {
+        font-size: 35px;
+        color: red;
+    }
+
+    /* win statement */
+    #win {
+        color: red;
+    }
+
+    /* text: errors */
+    #mistake {
+        color: red;
+        font-size: 35px;
+    }
+
+    /* style board */
+    #board {
+        width: 900px;
+        height: 900px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    /* the bottom row of numbers */
+    #digits {
+        width: 900px;
+        height: 100px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        border-radius: 10px;
+    }
+
+    /* sudoku tiles */
+    .tile {
+        width: 96px;
+        height: 96px;
+        border: 1px solid lightgray;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* row of number choices */
+    .number {
+        width: 88px;
+        height: 88px;
+        margin: 4px;
+        border: 2px solid black;
+        border-radius: 10px;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* select number tile */
+    .number-selected {
+        background-color: lightgray;
+    }
+
+    /* create shadow on the tiles with given numbers */
+    .tile-start {
+        background-color: gainsboro;
+    }
+
+    /* the lines on the gameboard */
+    .horizontal-line {
+        border-bottom: 3px solid black;
+    }
+
+    .vertical-line {
+        border-right: 3px solid black;
+    }
+
+    .tile-guessed {
+        background-color: #3b82f6;
+        color: black;
+    }
+
+    #guess-btn.active {
+        background-color: #1d4ed8;
+        color: white;
+    }
+
+    .tile-wrong {
+        background-color: #add8e6; 
+        color: #00008b;            
+    }
+
+    .tile-selected {
+        outline: 2px solid #007bff;
+        outline-offset: -2px;
+    }
+
+    #new-game-btn {
+        width: 150px;
+        height: 50px;
+        border-radius: 15px;
+        background-color: #3b82f6;
+        color: white;
+        border: 2px solid black;
+        font-family: inherit;
+        font-size: 25px;
+        margin-top: 10px;
+    }
+}
+
+/* ======================================= */
+/* ipad mini */
+@media screen and (max-width: 768px) {
+    /* grey bar under title */
+    hr {
+        width: 500px;
+    }
+
+    /* text: errors number */
+    #errors {
+        font-size: 35px;
+        color: red;
+    }
+
+    /* win statement */
+    #win {
+        color: red;
+    }
+
+    /* text: errors */
+    #mistake {
+        color: red;
+        font-size: 35px;
+    }
+
+    /* style board */
+    #board {
+        width: 900px;
+        height: 900px;
+        margin: -100px -65px;
+        display: flex;
+        flex-wrap: wrap;
+        scale: 0.8;
+    }
+
+    /* the bottom row of numbers */
+    #digits {
+        width: 900px;
+        height: 100px;
+        margin: 0 -65px;
+        display: flex;
+        flex-wrap: wrap;
+        border-radius: 10px;
+        scale: 0.8;
+    }
+
+    /* sudoku tiles */
+    .tile {
+        width: 96px;
+        height: 96px;
+        border: 1px solid lightgray;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* row of number choices */
+    .number {
+        width: 88px;
+        height: 88px;
+        margin: 4px;
+        margin-top: 30px;
+        border: 2px solid black;
+        border-radius: 10px;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* select number tile */
+    .number-selected {
+        background-color: lightgray;
+    }
+
+    /* create shadow on the tiles with given numbers */
+    .tile-start {
+        background-color: gainsboro;
+    }
+
+    /* the lines on the gameboard */
+    .horizontal-line {
+        border-bottom: 3px solid black;
+    }
+
+    .vertical-line {
+        border-right: 3px solid black;
+    }
+
+    .tile-guessed {
+        background-color: #3b82f6;
+        color: black;
+    }
+
+    #guess-btn.active {
+        background-color: #1d4ed8;
+        color: white;
+    }
+
+    .tile-wrong {
+        background-color: #add8e6; 
+        color: #00008b;            
+    }
+
+    .tile-selected {
+        outline: 2px solid #007bff;
+        outline-offset: -2px;
+    }
+
+    #new-game-btn {
+        width: 150px;
+        height: 50px;
+        border-radius: 15px;
+        background-color: #3b82f6;
+        color: white;
+        border: 2px solid black;
+        font-family: inherit;
+        font-size: 25px;
+        margin-top: 30px;
+    }
+}
+
+/* ======================================= */
+/* iphone 16 pro max */
+@media screen and (max-width: 440px) {
+    /* grey bar under title */
+    hr {
+        width: 500px;
+        margin-left: 100px;
+    }
+    /* title sudoku */
+    h1 {
+        margin-left: 325px;
+    }
+    #win {
+        margin-left: 325px;
+    }
+    /* text: errors number */
+    #errors {
+        font-size: 35px;
+        color: red;
+        margin-left: 325px;
+    }
+
+    /* win statement */
+    #win {
+        color: red;
+    }
+
+    /* text: errors */
+    #mistake {
+        color: red;
+        font-size: 35px;
+    }
+
+    /* style board */
+    #board {
+        width: 900px;
+        height: 900px;
+        margin: -100px -65px;
+        display: flex;
+        flex-wrap: wrap;
+        scale: 0.8;
+    }
+
+    /* the bottom row of numbers */
+    #digits {
+        width: 900px;
+        height: 100px;
+        margin: 0 -65px;
+        display: flex;
+        flex-wrap: wrap;
+        border-radius: 10px;
+        scale: 0.8;
+    }
+
+    /* sudoku tiles */
+    .tile {
+        width: 96px;
+        height: 96px;
+        border: 1px solid lightgray;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* row of number choices */
+    .number {
+        width: 88px;
+        height: 88px;
+        margin: 4px;
+        margin-top: 30px;
+        border: 2px solid black;
+        border-radius: 10px;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* select number tile */
+    .number-selected {
+        background-color: lightgray;
+    }
+
+    /* create shadow on the tiles with given numbers */
+    .tile-start {
+        background-color: gainsboro;
+    }
+
+    /* the lines on the gameboard */
+    .horizontal-line {
+        border-bottom: 3px solid black;
+    }
+
+    .vertical-line {
+        border-right: 3px solid black;
+    }
+
+    .tile-guessed {
+        background-color: #3b82f6;
+        color: black;
+    }
+
+    #guess-btn.active {
+        background-color: #1d4ed8;
+        color: white;
+    }
+
+    .tile-wrong {
+        background-color: #add8e6; 
+        color: #00008b;            
+    }
+
+    .tile-selected {
+        outline: 2px solid #007bff;
+        outline-offset: -2px;
+    }
+
+    #new-game-btn {
+        width: 150px;
+        height: 50px;
+        border-radius: 15px;
+        background-color: #3b82f6;
+        color: white;
+        border: 2px solid black;
+        font-family: inherit;
+        font-size: 25px;
+        margin-top: 30px;
+        margin-left: 310px;
+    }
+}
+
+/* ======================================= */
+/* pixel 9 */
+@media screen and (max-width: 412px) {
+    /* grey bar under title */
+    hr {
+        width: 500px;
+        margin-left: 100px;
+    }
+    /* title sudoku */
+    h1 {
+        margin-left: 325px;
+    }
+    /* text: errors */
+    #win {
+        margin-left: 330px;
+    }
+    /* text: errors number */
+    #errors {
+        font-size: 35px;
+        color: red;
+        margin-left: 350px;
+        margin-top: -10px;
+    }
+
+    /* win statement */
+    #win {
+        color: red;
+    }
+
+    /* text: errors */
+    #mistake {
+        color: red;
+        font-size: 30px;
+    }
+
+    /* style board */
+    #board {
+        width: 900px;
+        height: 900px;
+        margin: -220px -65px;
+        display: flex;
+        flex-wrap: wrap;
+        scale: 0.4;
+    }
+
+    /* the bottom row of numbers */
+    #digits {
+        width: 900px;
+        height: 100px;
+        margin: 0 -65px;
+        display: flex;
+        flex-wrap: wrap;
+        border-radius: 10px;
+        scale: 0.4;
+    }
+
+    /* sudoku tiles */
+    .tile {
+        width: 96px;
+        height: 96px;
+        border: 1px solid lightgray;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* row of number choices */
+    .number {
+        width: 88px;
+        height: 88px;
+        margin: 4px;
+        margin-top: -100px;
+        border: 2px solid black;
+        border-radius: 10px;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* select number tile */
+    .number-selected {
+        background-color: lightgray;
+    }
+
+    /* create shadow on the tiles with given numbers */
+    .tile-start {
+        background-color: gainsboro;
+    }
+
+    /* the lines on the gameboard */
+    .horizontal-line {
+        border-bottom: 3px solid black;
+    }
+
+    .vertical-line {
+        border-right: 3px solid black;
+    }
+
+    .tile-guessed {
+        background-color: #3b82f6;
+        color: black;
+    }
+
+    #guess-btn.active {
+        background-color: #1d4ed8;
+        color: white;
+    }
+
+    .tile-wrong {
+        background-color: #add8e6; 
+        color: #00008b;            
+    }
+
+    .tile-selected {
+        outline: 2px solid #007bff;
+        outline-offset: -2px;
+    }
+
+    #new-game-btn {
+        width: 150px;
+        height: 30px;
+        border-radius: 15px;
+        background-color: #3b82f6;
+        color: white;
+        border: 2px solid black;
+        font-family: inherit;
+        font-size: 25px;
+        margin-top: 10px;
+        margin-left: 310px;
+    }
+}
+
+/* ======================================= */
+/* iphone 16  */
+@media screen and (max-width: 393px) {
+    /* grey bar under title */
+    hr {
+        width: 500px;
+        margin-left: 100px;
+    }
+    /* title sudoku */
+    h1 {
+        margin-left: 300px;
+    }
+    /* errors word */
+    #win {
+        margin-left: 320px;
+    }
+    /* text: errors number */
+    #errors {
+        font-size: 35px;
+        color: red;
+        margin-left: 350px;
+    }
+
+    /* win statement */
+    #win {
+        color: red;
+    }
+
+    /* text: errors */
+    #mistake {
+        color: red;
+        font-size: 35px;
+    }
+
+    /* style board */
+    #board {
+        width: 900px;
+        height: 900px;
+        margin: -100px -75px;
+        display: flex;
+        flex-wrap: wrap;
+        scale: 0.8;
+    }
+
+    /* the bottom row of numbers */
+    #digits {
+        width: 900px;
+        height: 100px;
+        margin: 0 -65px;
+        display: flex;
+        flex-wrap: wrap;
+        border-radius: 10px;
+        scale: 0.8;
+    }
+
+    /* sudoku tiles */
+    .tile {
+        width: 96px;
+        height: 96px;
+        border: 1px solid lightgray;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* row of number choices */
+    .number {
+        width: 88px;
+        height: 88px;
+        margin: 4px;
+        margin-top: 30px;
+        border: 2px solid black;
+        border-radius: 10px;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* select number tile */
+    .number-selected {
+        background-color: lightgray;
+    }
+
+    /* create shadow on the tiles with given numbers */
+    .tile-start {
+        background-color: gainsboro;
+    }
+
+    /* the lines on the gameboard */
+    .horizontal-line {
+        border-bottom: 3px solid black;
+    }
+
+    .vertical-line {
+        border-right: 3px solid black;
+    }
+
+    .tile-guessed {
+        background-color: #3b82f6;
+        color: black;
+    }
+
+    #guess-btn.active {
+        background-color: #1d4ed8;
+        color: white;
+    }
+
+    .tile-wrong {
+        background-color: #add8e6; 
+        color: #00008b;            
+    }
+
+    .tile-selected {
+        outline: 2px solid #007bff;
+        outline-offset: -2px;
+    }
+
+    #new-game-btn {
+        width: 150px;
+        height: 50px;
+        border-radius: 15px;
+        background-color: #3b82f6;
+        color: white;
+        border: 2px solid black;
+        font-family: inherit;
+        font-size: 25px;
+        margin-top: 30px;
+        margin-left: 310px;
+    }
+}
+
+/* ======================================= */
+/* iphone se  */
+@media screen and (max-width: 375px) {
+    /* grey bar under title */
+    hr {
+        width: 500px;
+        margin-left: 100px;
+    }
+    /* title sudoku */
+    h1 {
+        margin-left: 325px;
+    }
+    #win {
+        margin-left: 325px;
+    }
+    /* text: errors number */
+    #errors {
+        font-size: 35px;
+        color: red;
+        margin-left: 325px;
+    }
+
+    /* win statement */
+    #win {
+        color: red;
+    }
+
+    /* text: errors */
+    #mistake {
+        color: red;
+        font-size: 35px;
+    }
+
+    /* style board */
+    #board {
+        width: 900px;
+        height: 900px;
+        margin: -100px -75px;
+        display: flex;
+        flex-wrap: wrap;
+        scale: 0.8;
+    }
+
+    /* the bottom row of numbers */
+    #digits {
+        width: 900px;
+        height: 100px;
+        margin: 0 -65px;
+        display: flex;
+        flex-wrap: wrap;
+        border-radius: 10px;
+        scale: 0.8;
+    }
+
+    /* sudoku tiles */
+    .tile {
+        width: 96px;
+        height: 96px;
+        border: 1px solid lightgray;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* row of number choices */
+    .number {
+        width: 88px;
+        height: 88px;
+        margin: 4px;
+        margin-top: 30px;
+        border: 2px solid black;
+        border-radius: 10px;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* select number tile */
+    .number-selected {
+        background-color: lightgray;
+    }
+
+    /* create shadow on the tiles with given numbers */
+    .tile-start {
+        background-color: gainsboro;
+    }
+
+    /* the lines on the gameboard */
+    .horizontal-line {
+        border-bottom: 3px solid black;
+    }
+
+    .vertical-line {
+        border-right: 3px solid black;
+    }
+
+    .tile-guessed {
+        background-color: #3b82f6;
+        color: black;
+    }
+
+    #guess-btn.active {
+        background-color: #1d4ed8;
+        color: white;
+    }
+
+    .tile-wrong {
+        background-color: #add8e6; 
+        color: #00008b;            
+    }
+
+    .tile-selected {
+        outline: 2px solid #007bff;
+        outline-offset: -2px;
+    }
+
+    #new-game-btn {
+        width: 150px;
+        height: 50px;
+        border-radius: 15px;
+        background-color: #3b82f6;
+        color: white;
+        border: 2px solid black;
+        font-family: inherit;
+        font-size: 25px;
+        margin-top: 30px;
+        margin-left: 310px;
+    }
+}
+
+/* ======================================= */
+/* samsung galaxy  */
+@media screen and (max-width: 360px) {
+    /* grey bar under title */
+    hr {
+        width: 500px;
+        margin-left: 100px;
+    }
+    /* title sudoku */
+    h1 {
+        margin-left: 325px;
+    }
+    #win {
+        margin-left: 325px;
+    }
+    /* text: errors number */
+    #errors {
+        font-size: 35px;
+        color: red;
+        margin-left: 350px;
+    }
+
+    /* win statement */
+    #win {
+        color: red;
+    }
+
+    /* text: errors */
+    #mistake {
+        color: red;
+        font-size: 35px;
+    }
+
+    /* style board */
+    #board {
+        width: 900px;
+        height: 900px;
+        margin: -100px -75px;
+        display: flex;
+        flex-wrap: wrap;
+        scale: 0.8;
+    }
+
+    /* the bottom row of numbers */
+    #digits {
+        width: 900px;
+        height: 100px;
+        margin: 0 -65px;
+        display: flex;
+        flex-wrap: wrap;
+        border-radius: 10px;
+        scale: 0.8;
+    }
+
+    /* sudoku tiles */
+    .tile {
+        width: 96px;
+        height: 96px;
+        border: 1px solid lightgray;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* row of number choices */
+    .number {
+        width: 88px;
+        height: 88px;
+        margin: 4px;
+        margin-top: 30px;
+        border: 2px solid black;
+        border-radius: 10px;
+        font-size: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* select number tile */
+    .number-selected {
+        background-color: lightgray;
+    }
+
+    /* create shadow on the tiles with given numbers */
+    .tile-start {
+        background-color: gainsboro;
+    }
+
+    /* the lines on the gameboard */
+    .horizontal-line {
+        border-bottom: 3px solid black;
+    }
+
+    .vertical-line {
+        border-right: 3px solid black;
+    }
+
+    .tile-guessed {
+        background-color: #3b82f6;
+        color: black;
+    }
+
+    #guess-btn.active {
+        background-color: #1d4ed8;
+        color: white;
+    }
+
+    .tile-wrong {
+        background-color: #add8e6; 
+        color: #00008b;            
+    }
+
+    .tile-selected {
+        outline: 2px solid #007bff;
+        outline-offset: -2px;
+    }
+
+    #new-game-btn {
+        width: 150px;
+        height: 50px;
+        border-radius: 15px;
+        background-color: #3b82f6;
+        color: white;
+        border: 2px solid black;
+        font-family: inherit;
+        font-size: 25px;
+        margin-top: 50px;
+        margin-left: 310px;
+    }
+}
